@@ -1,1 +1,6 @@
-# daria
+# دارایی من 2.0
+Android native Java, Gradle 8.9, JDK 17, Android SDK 35. Build: gradle assembleDebug. APK: app/build/outputs/apk/debug/app-debug.apk. GitHub Actions also builds a debug APK. Twelve assets: gold18, gold24 (grams), usd, eur, usdt, emami, bahar, half, quarter, gramcoin, digitalgold (per gram), xaut (per XAUT). Prices are per unit in IRR. Manual entry persists locally. Optional HTTPS JSON source must return all twelve positive numeric IRR prices, e.g. {"gold18":80000000,"gold24":106666667,"usd":1000000,"eur":1100000,"usdt":1000000,"emami":900000000,"bahar":850000000,"half":500000000,"quarter":300000000,"gramcoin":150000000,"digitalgold":80000000,"xaut":3000000000}. Example only. No live provider configured or verified. No APK built in this environment.
+
+Digital gold and XAUT support decimal quantities. Enter IRR per gram or per XAUT manually, or provide them in the optional HTTPS JSON source. No verified default live provider.
+
+GitHub Actions: push the extracted project contents (including .github) to the repository root, then download Darayi-APK from Actions after a successful run. The ZIP is an artifact containing app-debug.apk. Debug APK is for testing, not a signed release. No build was executed in this environment.
